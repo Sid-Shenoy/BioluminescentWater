@@ -1,0 +1,54 @@
+{
+    "settingsVersion": 1,
+    "viewSize": [ 1280, 800 ],
+    "frameMaxDt": 0.050,
+
+    "water": {
+        "waveSpeed": 1.8,
+        "viscosity": 0.002,
+        "globalDamping": 0.998,
+        "normalScale": 2.0,
+        "cflSafety": 0.9,
+        "edgeDamping": 0.98,
+        "edgeWidth": 2,
+        "useVelocityMipsForCFL": true,
+        "maxSubstepDt": 0.0167,
+        "maxSubsteps": 3,
+        "cellSize": 1.0
+    },
+
+    "glow": {
+        "threshold": 0.02,
+        "halfLife": 0.8,
+        "dtClamp": 0.050,
+        "spreadStrength": 0.6,
+        "spreadRadiusTexels": 1.2,
+        "clampMax": 1.5,
+        "metric": "HeightTimeDerivative",
+        "metricWeights": [ 1.0, 0.0, 0.0 ],
+        "metricScale": [ 1.0, 1.0, 1.0 ],
+        "enabled": true
+    },
+
+    "post": {
+        "bloomThreshold": 0.9,
+        "bloomSigma": 3.0,
+        "bloomIters": 5,
+        "bloomDownscale": 2,
+        "exposure": 1.3,
+        "whitePoint": 2.5,
+        "baseWaterColor": [ 0.02, 0.06, 0.09 ],
+        "lightDirection": [ 0.3, 0.7, 0.6 ],
+        "specular": 0.25,
+        "shininess": 48.0,
+        "reflectionStrength": 0.0,
+        "glowColor": [ 0.0, 0.80, 1.0 ],
+        "enableBloom": true
+    },
+
+    "brush": {
+        "radius": 0.05,
+        "strength": 0.6,
+        "affectVelocity": true
+    }
+}

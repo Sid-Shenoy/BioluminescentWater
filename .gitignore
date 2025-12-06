@@ -1,0 +1,55 @@
+# Visual Studio / MSVC
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+ARM64/
+ARM64EC/
+Win32/
+ipch/
+
+# MSVC intermediates / logs
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.lib
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+*.FileListAbsolute.txt
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+*.cache
+
+# Resource compiler outputs
+*.res
+
+# openFrameworks project build artifacts
+obj/
+bin/*.exe
+bin/*.pdb
+bin/*.lib
+bin/*.exp
+bin/*.dll
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep project assets and source tracked
+!bin/data/
+!bin/data/**
+
+!bin/data/settings.json
